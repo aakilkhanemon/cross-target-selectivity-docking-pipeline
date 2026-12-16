@@ -1,6 +1,5 @@
 # Wakame ACE-1 / ACE-2 Cross-Target Docking Pipeline
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](environment.yml)
 [![Docking Engine: AutoDock4Zn](https://img.shields.io/badge/Docking-AutoDock4Zn-green.svg)](external_tools/README.md)
 
@@ -13,14 +12,14 @@ A reproducible computational drug-discovery pipeline evaluating **20 *Undaria pi
 
 ---
 
-## Executive Overview & Multi-Tiered Workflow
+## Executive Overview and Multi-Tiered Workflow
 
 This repository organizes cross-target structure-based screening around target-specific metalloproteinase biology, tetrahedral zinc parameterization (`TZ` pseudo-atoms and `AD4Zn.DAT`), and strict validation gates:
 
-1. **Ligand Curation & AI-ADMET Gatekeeping:** Standardizes all-L peptides (`VY`, `FY`, `IW`, `YH`, `KY`, `AW`, `VW`, `AIYK`), fatty acids (`EPA`, `DHA`), remaining Wakame bioactives, and controls at physiological pH 7.4, filtering candidates via ADMET pharmacokinetic and toxicity criteria before structure-based docking.
+1. **Ligand Curation and AI-ADMET Gatekeeping:** Standardizes all-L peptides (`VY`, `FY`, `IW`, `YH`, `KY`, `AW`, `VW`, `AIYK`), fatty acids (`EPA`, `DHA`), remaining Wakame bioactives, and controls at physiological pH 7.4, filtering candidates via ADMET pharmacokinetic and toxicity criteria before structure-based docking.
 2. **Target-Engineered Receptor Preparation:** Retains Chain A, the catalytic $\text{Zn}^{2+}$ triad (`HEXXH+E`), and target-specific chloride ions, while stripping waters and glycans and anchoring `TZ` pseudo-atoms via `zinc_pseudo`.py.
-3. **Site-Specific AutoDock4Zn Docking & Redocking Validation:** Generates `60 × 60 × 60` (`0.375 Å` spacing) grids centered on each active site and requires native co-crystal redocking heavy-atom $\text{RMSD} \le 2.0\text{ \AA}$ prior to interpreting bioactive poses.
-4. **Rescoring, Induced-Fit Docking & MD/MM-GBSA Refinement:** Supports downstream `GNINA` 3D-CNN pose rescoring, induced-fit docking (IFD) to capture pocket plasticity and ACE-2 subdomain hinge closure (~16°), and explicit-solvent molecular dynamics (MD) with MM/GBSA and MM/PBSA free-energy refinement.
+3. **Site-Specific AutoDock4Zn Docking and Redocking Validation:** Generates `60 × 60 × 60` (`0.375 Å` spacing) grids centered on each active site and requires native co-crystal redocking heavy-atom $\text{RMSD} \le 2.0\text{ \AA}$ prior to interpreting bioactive poses.
+4. **Rescoring, Induced-Fit Docking and MD/MM-GBSA Refinement:** Supports downstream `GNINA` 3D-CNN pose rescoring, induced-fit docking (IFD) to capture pocket plasticity and ACE-2 subdomain hinge closure (~16°), and explicit-solvent molecular dynamics (MD) with MM/GBSA and MM/PBSA free-energy refinement.
 
 ---
 
