@@ -4,7 +4,7 @@
 [![Docking Engine: AutoDock4Zn](https://img.shields.io/badge/Docking-AutoDock4Zn-green.svg)](external_tools/README.md)
 
 A reproducible computational drug-discovery pipeline evaluating **20 *Undaria pinnatifida* (Wakame) bioactives** (including stereochemically validated all-L short peptides and polyunsaturated fatty acids such as EPA and DHA) alongside **5 reference controls** across human **ACE-1 C-domain**, **ACE-1 N-domain**, and counter-target **ACE-2**.
-
+ 
 <p align="center">
   <img src="assests/Architectural_workflow.png" alt="Cross-Target Docking Pipeline
 " width="850">
