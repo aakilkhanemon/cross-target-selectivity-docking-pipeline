@@ -68,9 +68,9 @@ wakame-ace-selectivity-docking/
 │   │   ├── redocking_rmsd.csv
 │   │   ├── binding_energies_master.csv
 │   │   └── subsite_interaction_matrix.csv
-│   └── figures/                        # Exported plots and structural figures
-├── .gitignore                          # Ignores *.map, *.maps.fld, temporary files, and cache folders
-├── environment.yml                     # Python/Conda environment for analysis and cheminformatics scripts
-├── CITATION.cff                        # Citation metadata for GitHub and Zenodo archiving
+│   └── figures/                        # Exported plots & structural figures
+├── .gitignore                          # Ignores *.map, *.maps.fld, temporary files, & cache folders
+├── environment.yml                     # Python/Conda environment for analysis & cheminformatics scripts
+├── CITATION.cff                        # Citation metadata for GitHub & Zenodo archiving
 ├── LICENSE                             # Repository code license
-└── README.md                           # Project documentation and workflow guide
+└── README.md                           # Project documentation & workflow guide
