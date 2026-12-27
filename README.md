@@ -58,7 +58,7 @@ wakame-ace-selectivity-docking/
 │   ├── 06_parse_dlg_results.py         # Parses .dlg logs into binding energies, cluster stats, and Zn contacts
 │   └── 07_analyze_subsite_contacts.py  # Maps ligand contacts across S2', S1', S1, and S2 residues
 ├── notebooks/
-│   ├── 01_redocking_validation.ipynb   # Verifies RMSD <= 2.0 A gatekeeper across all three targets
+│   ├── 01_redocking_validation.ipynb   # Verifies RMSD <= 2.0 Å gatekeeper across all three targets
 │   ├── 02_cross_target_selectivity.ipynb # Compares C-domain, N-domain, and ACE-2 off-target profiles
 │   └── 03_publication_figures.ipynb    # Generates summary figures and structural visualization scripts
 ├── results/
